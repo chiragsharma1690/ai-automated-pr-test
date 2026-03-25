@@ -1,0 +1,28 @@
+{
+  "name": "ai-automated-pr-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://x-access-token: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@github.com/chiragsharma1690/ai-automated-pr-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/chiragsharma1690/ai-automated-pr-test/issues"
+  },
+  "homepage": "https://github.com/chiragsharma1690/ai-automated-pr-test#readme",
+  "dependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "react-hook-form": "^7.72.0",
+    "react-router-dom": "^7.13.2",
+    "tailwindcss": "^4.2.2"
+  }
+}
