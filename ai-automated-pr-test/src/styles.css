@@ -1,0 +1,16 @@
+/* Tailwind CSS will be used for styling */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#loginForm, #dashboard {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  @apply bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-700;
+}
