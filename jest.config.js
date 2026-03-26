@@ -1,4 +1,10 @@
-module.exports = {
-  setupFilesAfterEnv: ['<rootDir>/setupTests.js'],
-  testEnvironment: 'jsdom',
-};
+{
+  "preset": "react",
+  "transform": {
+    "^.+\\.jsx?$": "babel-jest"
+  },
+  "testEnvironment": "jsdom",
+  "collectCoverageFrom": [
+    "src/**/*.{js,jsx}"
+  ]
+}
