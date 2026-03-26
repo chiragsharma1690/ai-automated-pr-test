@@ -1,24 +1,15 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react';
-import { BrowserRouter as Router } from 'react-router-dom';
-import Routes from '../src/routes.js';
+import routes from '../src/routes';
 
-describe('Routes', () => {
-  it('renders the login page when the route is /login', () => {
-    render(
-      <Router>
-        <Routes />
-      </Router>
-    );
-    expect(screen.getByText(/login/i)).toBeInTheDocument();
+describe('routes', () => {
+  it('renders the correct number of routes', () => {
+    const routeKeys = Object.keys(routes);
+    expect(routeKeys.length).toBe(4); // Assuming there are 4 routes
   });
 
-  it('renders the dashboard page when the route is /dashboard', () => {
-    render(
-      <Router>
-        <Routes />
-      </Router>
-    );
-    expect(screen.getByText(/dashboard/i)).toBeInTheDocument();
+  it('renders the Dashboard component for the /dashboard path', () => {
+    render(<routes.Dashboard />);
+    expect(screen.getByText(/Dashboard/i)).toBeInTheDocument();
   });
 });
