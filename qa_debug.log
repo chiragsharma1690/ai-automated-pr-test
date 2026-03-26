@@ -1,0 +1,74 @@
+
+
+==================================================
+🕒 2026-03-26 17:52:08
+💻 COMMAND: npm install --save-dev jest @testing-library/react @testing-library/jest-dom && npm test -- --coverage
+==================================================
+added 326 packages, and audited 350 packages in 15s
+
+50 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm error Missing script: "test"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: /Users/csharma/.npm/_logs/2026-03-26T12_22_08_059Z-debug-0.log
+
+==================================================
+🕒 2026-03-26 17:53:01
+💻 COMMAND: npm i -D jest @testing-library/react @testing-library/jest-dom && npx jest --coverage
+==================================================
+added 1 package, and audited 351 packages in 1s
+
+50 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+● Validation Error:
+
+  Test environment jest-environment-jsdom cannot be found. Make sure the testEnvironment configuration option points to an existing node module.
+
+  Configuration Documentation:
+  https://jestjs.io/docs/configuration
+
+
+As of Jest 28 "jest-environment-jsdom" is no longer shipped by default, make sure to install it separately.
+
+==================================================
+🕒 2026-03-26 17:53:20
+💻 COMMAND: npm i -D jest-environment-jsdom && npx jest --coverage
+==================================================
+added 41 packages, and audited 392 packages in 5s
+
+57 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+No tests found, exiting with code 1
+Run with `--passWithNoTests` to exit with code 0
+In /Users/csharma/Documents/jira-to-pr-test/backend/workspaces/ai-automated-pr-test
+  8 files checked.
+  testMatch: **/__tests__/**/*.?([mc])[jt]s?(x), **/?(*.)+(spec|test).?([mc])[jt]s?(x) - 0 matches
+  testPathIgnorePatterns: /node_modules/ - 8 matches
+  testRegex:  - 0 matches
+Pattern:  - 0 matches
+
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+
+==================================================
+🕒 2026-03-26 17:54:01
+💻 COMMAND: npm test --coverage
+==================================================
+npm warn Unknown cli config "--coverage". This will stop working in the next major version of npm.
+npm error Missing script: "test"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: /Users/csharma/.npm/_logs/2026-03-26T12_24_01_818Z-debug-0.log
